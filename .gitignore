@@ -1,0 +1,5 @@
+.env
+_xlsx_temp/
+_senda.zip
+vendor/
+*.log
